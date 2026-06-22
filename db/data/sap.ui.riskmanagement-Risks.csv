@@ -1,0 +1,6 @@
+ID,title,prio,descr,miti_ID,impact,criticality,supplierID,createdAt,createdBy,modifiedAt,modifiedBy
+7f8b2d1e,Data Breach - Customer Portal,1,Potential unauthorized access to customer PII via SQL injection vulnerabilities.,MITI-101,High,Critical,SUP-9901,2023-10-01T08:00:00Z,admin@company.com,2023-10-02T10:30:00Z,security_lead@company.com
+1a2b3c4d,Raw Material Shortage,2,Logistics strike in the EU causing a 2-week delay in steel shipments.,MITI-205,Medium,High,SUP-4423,2023-11-15T14:20:00Z,procurement_mgr@company.com,2023-11-16T09:15:00Z,procurement_mgr@company.com
+9k8j7h6g,Software License Expiry,3,Annual renewal for CAD software suite due end of quarter.,MITI-050,Low,Medium,SUP-1102,2024-01-10T11:45:00Z,it_dept@company.com,2024-01-10T11:45:00Z,it_dept@company.com
+5f4e3d2c,Server Hardware Failure,1,Redundant power supply in Data Center B reported intermittent faults.,MITI-312,High,High,SUP-8877,2024-02-05T16:00:00Z,ops_monitor@company.com,2024-02-06T08:20:00Z,infrastructure_lead@company.com
+0m9n8b7v,New Regulatory Compliance,2,Changes to GDPR-2 requirements impacting data storage policies.,MITI-404,Medium,Medium,SUP-0032,2024-03-12T09:00:00Z,legal_counsel@company.com,2024-03-14T14:10:00Z,legal_counsel@company.com
